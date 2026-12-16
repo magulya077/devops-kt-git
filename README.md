@@ -6,3 +6,5 @@
 ```bash
 git log --graph --all --oneline --decorate
 ```
+
+[Граф веток в GitHub Network](https://github.com/magulya077/devops-kt-git/network)
