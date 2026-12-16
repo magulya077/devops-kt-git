@@ -1,0 +1,16 @@
+*   ed4f679 (HEAD -> main) Resolve conflict between public and internal paths
+|\  
+| * 9600351 (feature/gateway-route) Add a gateway path prefix
+* |   bccfaad Merge internal API route
+|\ \  
+| |/  
+|/|   
+| * 05fdf22 (feature/api-route) Name the resource after lost items
+|/  
+*   1c1e1b5 Merge item schema
+|\  
+| * cab5b9d (feature/schema) Design the lost item fields
+|/  
+* d82740f Sketch the first resource route
+* 22eb6c1 Define the applicant workflow
+* 6d4a68f Describe the lost-and-found project
