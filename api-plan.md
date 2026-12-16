@@ -1,3 +1,3 @@
 # План API
 
-Маршрут: /lost-items
+Внутренний маршрут: /lost-items. Внешний маршрут: /api/lost-items.
